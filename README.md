@@ -48,4 +48,4 @@ Fifth, Connect redstone from the lever to the piston
 Sixth, test it!
 # Warping up.
 I am right. I have 10 years of redstone experience. So GG's AI, but we don't need you! Humans > AI. BETTER LUCK NEXT TIME :)
-Also, proof is in this link: 
+Also, proof is in this link: https://github.com/gc2037/WE_ARE_SAFE_AGAIN/issues/1
